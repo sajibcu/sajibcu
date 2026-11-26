@@ -6,7 +6,7 @@
 
 <p>
   <a href="https://www.linkedin.com/in/0sajib0/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:0sajib0@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:sajibcu55@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="tel:+60143574051"><img src="https://img.shields.io/badge/+60%2014--357%204051-25D366?style=for-the-badge&logo=phone&logoColor=white" alt="Phone"/></a>
   <img src="https://img.shields.io/badge/Kuala%20Lumpur%2C%20Malaysia-1E293B?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
   <img src="https://img.shields.io/badge/Open%20to%20Relocate-22C55E?style=for-the-badge&logo=rocket&logoColor=white" alt="Open to Relocate"/>
@@ -207,7 +207,7 @@ I'm a **Senior Backend Engineer** with **8+ years** of experience building enter
 I'm always open to discussing backend engineering, microservices or new opportunities.
 
 <a href="https://www.linkedin.com/in/0sajib0/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:0sajib0@gmail.com"><img src="https://img.shields.io/badge/0sajib0%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="mailto:sajibcu55@gmail.com"><img src="https://img.shields.io/badge/sajibcu55%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="tel:+60143574051"><img src="https://img.shields.io/badge/+60%2014--357%204051-25D366?style=for-the-badge&logo=phone&logoColor=white" alt="Phone"/></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:1E293B&height=100&section=footer" width="100%"/>
