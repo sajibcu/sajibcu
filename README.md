@@ -6,6 +6,8 @@
 
 <p>
   <a href="https://www.linkedin.com/in/0sajib0/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:0sajib0@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="tel:+60143574051"><img src="https://img.shields.io/badge/+60%2014--357%204051-25D366?style=for-the-badge&logo=phone&logoColor=white" alt="Phone"/></a>
   <img src="https://img.shields.io/badge/Kuala%20Lumpur%2C%20Malaysia-1E293B?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
   <img src="https://img.shields.io/badge/Open%20to%20Relocate-22C55E?style=for-the-badge&logo=rocket&logoColor=white" alt="Open to Relocate"/>
   <img src="https://komarev.com/ghpvc/?username=sajibcu&style=for-the-badge&color=blueviolet&label=Profile+Views" alt="Profile views"/>
@@ -26,6 +28,9 @@ I'm a **Senior Backend Engineer** with **8+ years** of experience building enter
 - 🏆 **ACM ICPC** Asia Regional (Dhaka Site) contestant
 - 🎓 M.Sc. & B.Sc. in Computer Science & Engineering, **University of Chittagong**
 - 💬 Ask me about **Java, Spring Boot, microservices, REST API design and banking systems**
+- 🤝 Comfortable in **agile Scrum**, a strong team player and a quick learner who loves solving problems
+- ⭐ Top skills: **Back-End Web Development · JSON · RDBMS**
+- 🗣️ Languages: **Bangla · English**
 
 ---
 
@@ -66,18 +71,103 @@ I'm a **Senior Backend Engineer** with **8+ years** of experience building enter
 | **Jr. Programmer** | MicroMac Techno Valley Ltd. | Jan 2018 – Apr 2019 |
 
 <details>
-<summary><b>✨ Key Highlights</b></summary>
+<summary><b>🏦 Senior Software Development Engineer · DSS Software Solutions Sdn. Bhd.</b> (Sep 2025 – Present · Kuala Lumpur)</summary>
 <br/>
 
-- 🔐 **Standard Chartered Bank:** worked on security vulnerability fixes for the iBanking platform across multiple markets, taking each issue from analysis through remediation, testing and deployment.
-- 🛡️ **PETRONAS Digital:** built custom error handling that **reduced system crashes by 25%** and **cut error resolution time by 40%**.
-- ⚡ **PETRONAS Digital:** designed scalable REST APIs that **improved system performance by 5%**.
-- 📈 **PETRONAS Digital:** set up AWS Lambda monitoring with Elastic APM (CPU and memory tracking, alerts at a 20% error rate).
-- 🔒 **PETRONAS Digital:** fixed 5 security vulnerabilities, including header injection.
-- 👥 **Emerging IT:** mentored and supervised a team of 5 developers, and integrated the SSLCOMMERZ payment gateway and Vimeo.
-- 🏦 **MicroMac:** built banking software, including a Loan Document Management System, and optimized MySQL queries.
+*Client: Standard Chartered Bank*
+
+- Worked on security vulnerability remediation for Standard Chartered's iBanking platform across multiple markets.
+- Worked with the security, QA, DevOps and business teams to take each vulnerability through analysis, remediation, testing and deployment.
 
 </details>
+
+<details>
+<summary><b>⛽ Software Engineer · PETRONAS Digital Sdn Bhd</b> (Feb 2024 – Aug 2025 · Kuala Lumpur)</summary>
+<br/>
+
+- Built custom error handling that **reduced system crashes by 25%** and **cut error resolution time by 40%**.
+- Designed and developed scalable REST APIs with new features that **improved system performance by 5%**.
+- Fixed **5 security vulnerabilities**, including header injection.
+- Set up AWS Lambda monitoring with **Elastic APM**: CPU and memory tracking, plus alerts when errors pass a 20% threshold.
+- Configured and managed CI/CD pipelines.
+
+</details>
+
+<details>
+<summary><b>🧠 Software Engineer · Skill Quotient</b> (Nov 2023 – Aug 2025 · Kuala Lumpur)</summary>
+<br/>
+
+- Software Engineer based in Kuala Lumpur.
+
+</details>
+
+<details>
+<summary><b>👗 Senior Software Engineer · NITEX</b> (Mar 2022 – Sep 2023 · Dhaka)</summary>
+<br/>
+
+*A B2B platform that lets global fashion brands manage their whole supply chain with full transparency.*
+
+- Worked with a cross-functional team to define, design and ship new features.
+- Worked with 5 other engineers on technical decisions.
+- Designed and developed REST APIs.
+- Maintained and improved existing applications.
+- Reviewed code.
+
+</details>
+
+<details>
+<summary><b>🚀 Senior Software Engineer · Emerging IT Bangladesh Ltd.</b> (Aug 2021 – Feb 2022 · Dhaka)</summary>
+<br/>
+
+- Worked with the Product Owner to write use cases and prioritize features for upcoming sprints.
+- Mentored and supervised a team of **5 developers**.
+- Built back-end APIs and resolved technical and functional issues.
+- Integrated third-party APIs such as the **SSLCOMMERZ** payment gateway and **Vimeo**.
+
+</details>
+
+<details>
+<summary><b>💻 Software Engineer · Emerging IT Bangladesh Ltd.</b> (May 2019 – Jul 2021 · Dhaka)</summary>
+<br/>
+
+- Designed and developed REST APIs for mobile and web apps.
+- Analyzed requirements from each client's business goals and customized the software to fit.
+- Researched and learned new technologies.
+- Worked full stack: built and deployed both backend and frontend.
+
+**Tech:** Java, Spring (Boot, Security, Data), Hibernate, RESTful APIs, JWT, PostgreSQL, MinIO, Kafka, Elasticsearch, Hazelcast, Docker, Angular 8, Git, Bitbucket, Gradle, IntelliJ IDEA
+
+</details>
+
+<details>
+<summary><b>🏛️ Jr. Programmer · MicroMac Techno Valley Ltd.</b> (Jan 2018 – Apr 2019 · Dhaka)</summary>
+<br/>
+
+- Gathered requirements from the client team and discussed them with the project manager.
+- Built banking applications in **PHP (CodeIgniter)** with clean, easy-to-debug code.
+- Wrote maintainable, extensible code as part of a team.
+- Supported banks with software issues.
+- Built new modules for an existing **Loan Document Management System**.
+- Optimized **MySQL** queries to cut response times.
+
+</details>
+
+---
+
+## 🎓 Education
+
+| Degree | Institution | Years |
+|--------|-------------|-------|
+| **M.Sc. (Eng.)**, Computer Science & Engineering | University of Chittagong | 2017 – 2018 |
+| **B.Sc. (Eng.)**, Computer Science & Engineering | University of Chittagong | 2012 – 2017 |
+| **HSC**, Science | Savar Model College | 2009 – 2011 |
+| **SSC**, Science | Amtuli F.S High School | 2005 – 2009 |
+
+---
+
+## 🏆 Honors & Awards
+
+- 🥇 **ACM ICPC Asia Regional**, Dhaka Site
 
 ---
 
@@ -117,6 +207,8 @@ I'm a **Senior Backend Engineer** with **8+ years** of experience building enter
 I'm always open to discussing backend engineering, microservices or new opportunities.
 
 <a href="https://www.linkedin.com/in/0sajib0/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:0sajib0@gmail.com"><img src="https://img.shields.io/badge/0sajib0%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="tel:+60143574051"><img src="https://img.shields.io/badge/+60%2014--357%204051-25D366?style=for-the-badge&logo=phone&logoColor=white" alt="Phone"/></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:1E293B&height=100&section=footer" width="100%"/>
 
